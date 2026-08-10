@@ -1,0 +1,22 @@
+*{
+    /* select all*/
+    padding: 0;
+    margin: 0;
+
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    font-family: Verdana ;
+
+}
+body{
+    background-color: rgb(35, 35, 188);
+}
+header{
+    width: 1024px;
+box-sizing: border-box;
+padding: 0px 22px;
+border: 2px solid black;
+margin: auto;
+}
